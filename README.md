@@ -1,13 +1,12 @@
-# CS 4371 - Team Project
-**Group 2:** Axel Suarez, Hunter Bowen, John Mattes, Kai Jones, Kyle Haake
+# CS 4379H - Team Project
+**Group 2:** Aaron Espinoza, Skylar McCauley, John Mattes
 
 ## Getting Started
 
 ### Prerequisites
-
 * conda
-* Python 3.12.*
-* pip (install via conda)
+* Python 3.14.8+
+* pip
 
 ### Installation
 
@@ -15,76 +14,52 @@
 
 `conda create --name myenv`
 
+`conda activate myenv`
+
+* Feel free to replace "myenv" with whatever name you want to give to your new conda virtual environment.
+
 #### Clone the repository:
 
-`git clone https://github.com/huntercbowen/CS4371-Project-Group-2.git`
+`git clone https://github.com/Acesp25/CS4379H-Project.git`
+
+`cd CS4379H-Project`
 
 #### Install dependencies:
 
-`cd CS4371-Project-Group-2`
-
-`conda activate myenv`
-
 `pip install -r requirements.txt`
 
-## Usage
+### Usage
+
+* Depending on your operating system, use either "python" or "python3" for the following commands.
 
 #### First change directory to "src":
 
-`cd CS4371-Project-Group-2/src`
+`cd CS4379H-Project/src`
 
 #### To run the project as intended:
 
-`git switch main`
+`python3 -m cli_tool`
 
-`python3 cli.py`
+#### To run *ONLY* the (refactored) original program:
 
-* Depending on your operating system, user either "python" (Windows) or "python3" (MacOS/Linux) for the above command
+`python3 -m original_refactored`
 
-#### To run the demo version:
+#### To run *ONLY* the compact PLS variant:
 
-`git fetch origin`
+`python3 -m compact_pls`
 
-`git switch demo`
+#### To run *ONLY* the dropped hex encoding variant:
 
-`python3 cli.py`
+`python3 -m drop_hex_encode`
 
-* Depending on your operating system, user either "python" (Windows) or "python3" (MacOS/Linux) for the above command
+#### To run *ONLY* the variant without PLS:
 
-#### Commands:
+`python3 -m no_pls`
 
-* Enter `1` to list all attack types that you can choose to hide
+### Our Contributions
 
-* Enter `2` to actually select an attack type to hide
+TODO: Add descriptive information about the different variants after they are built.
 
-* Enter `0` to exit the program
+### Acknowledgements
 
-#### Output:
-
-* For each run, Accuracy, Precision, Recall, F1 score, and Detection Rate are appended to the `metrics.csv` file found in `CS4371-Project-Group-2/results/csv`
-
-* For each run, a new bar chart and confusion matrix for the *class prediction breakdown* can be found in `CS4371-Project-Group-2/results/graphs`
-
-## Our Contributions
-
-We created a CLI tool to make the process of hiding specific training data from the CNN model easier for users. Instead of having to manually pull `.csv` files from the `CS4371-Project-Group-2/data/train` directory, the CLI tool creates and uses a `.../data/.temp` directory for temporary storage of the withheld training data.
-
-We created a `.../results/csv/metrics.csv` file to store the Accuracy, Precision, Recall, F1 score, and Detection Rate for each run of the program for later comparison.
-
-We added functionality to produce matplotlib *bar charts* and *confusion matrices* that visually show the class breakdown of predictions that the model made for the instances of test data rows that are of the class type that was hidden. These graphs are stored in `.../results/graphs/`.
-
-## Additional References
-
-**CICIoMT2024: A benchmark dataset for multi-protocol security assessment in IoMT by Sajjad Dadkhah, Euclides Carlos Pinto Neto, Raphael Ferreira, Reginald Chukwuka Molokwu, Somayeh Sadeghi, and Ali A. Ghorbani**: The paper by Mohammadi et al. (2024) uses the CICIoMT 2024 dataset introduced in this paper to train and evaluate the CNN Model.
-
-* [Link to paper](https://www.sciencedirect.com/science/article/pii/S2542660524002920)
-
-**An Improved CNN-LSTM Based Intrusion Detection System for IoT Networks by Mohammad T. Ikhlas, Pohanyar K. Khil, Malik M. Aslam, and Muhammad K. Shahzad**: Extended the CNN model built by Mohammadi et al. (2024) by adding an LTSM layer, so the model can learn patterns in network traffic over time. They reported achieving higher accuracy than the results from the original CNN.
-
-* [Link to paper](https://arxiv.org/abs/2606.05776)
-
-## Acknowledgements
-
-We built our project on top of the work by **Alireza Mohammadi**, **Hosna Ghahramani**, **Seyyed Amir Asghari**, and **Medhi Aminian**. All credit for the original program goes to them. Here is a link to their original work: [Link to original GitHub repository](https://github.com/alirezamohamadiam/Securing-Healthcare-with-Deep-Learning-A-CNN-Based-Model-for-medical-IoT-Threat-Detection).
-
-The README for the original project can be found in `CS4371-Project-Group-2/docs/UPSTREAM_READMD.md`.
+We built our project on top of the work by Sahil Gangurde and Krishnakant Tiwari who go by the GitHub usernames of "lost_martian" and "Iamkkant". All credit for the original program goes to them. Here is a link to their original work: https://github.com/lostmartian/LSB-Steganography-using-Pixel-Locator-Sequence-With-AES.
