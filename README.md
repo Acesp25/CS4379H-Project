@@ -78,13 +78,13 @@ We created a `no_pls` variant that removes the need for a PLS file. Instead, the
 
 ## Additional References
 
-**Paper 1: Author names:** Description
+**Foundational Paper:** S. M. Masud Karim, M. S. Rahman and M. I. Hossain, *"A new approach for LSB based image steganography using secret key"*
 
-* [Link to paper](LINK HERE)
+* [Link to paper](https://ieeexplore.ieee.org/document/6164800)
 
-**Paper 2: Author names:** Description
+**Contemporary Paper:** Saralya Roy, Md. Moinul Islam, *"A Hybrid Secured Approach Combining LSB Steganography and AES Using Mosaic Images for Ensuring Data Security"*
 
-* [Link to paper](LINK HERE)
+* [Link to paper](https://dl.acm.org/doi/10.1007/s42979-022-01046-8)
 
 ## Acknowledgements
 
