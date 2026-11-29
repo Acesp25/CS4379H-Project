@@ -18,7 +18,7 @@ python3 bench_memory.py --with-hex path/to/with_hex/original_refactored \
 						--hex-dropped path/to/hex_dropped/original_refactored --quick
 ```
 
-Use `--csv path/to/results.csv` to choose a different output file.
+Use `--csv path/to/results.csv` to choose a different output file, or `--csv none` to skip CSV output.
 
 ## Requirements and runtime
 

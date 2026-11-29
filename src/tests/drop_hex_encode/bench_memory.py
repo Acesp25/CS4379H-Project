@@ -87,7 +87,8 @@ def main():
     ap.add_argument("--with-hex", required=True, help="original_refactored folder BEFORE the hex change")
     ap.add_argument("--hex-dropped", required=True, help="original_refactored folder AFTER the hex change")
     ap.add_argument("--quick", action="store_true", help="skip the 4 MP, 12 MP, and 24 MP images")
-    ap.add_argument("--csv", default="memory_results.csv", help="where to save the results")
+    ap.add_argument("--csv", default="memory_results.csv",
+                    help="where to save the results, or 'none' to skip CSV output")
     args = ap.parse_args()
 
     import numpy as np
@@ -115,11 +116,12 @@ def main():
                              "with_hex_rss_growth_mib": a.get("rss_growth_mib"), "with_hex_pls_pixels": a.get("pls_pixels"),
                              "hex_dropped_status": b["status"], "hex_dropped_peak_mb": b.get("peak_mb"),
                              "hex_dropped_rss_growth_mib": b.get("rss_growth_mib"), "hex_dropped_pls_pixels": b.get("pls_pixels")})
-    with open(args.csv, "w", newline="") as f:
-        wr = csv.DictWriter(f, fieldnames=list(rows[0]))
-        wr.writeheader()
-        wr.writerows(rows)
-    print(f"\nSaved {args.csv}")
+    if args.csv != "none":
+        with open(args.csv, "w", newline="") as f:
+            wr = csv.DictWriter(f, fieldnames=list(rows[0]))
+            wr.writeheader()
+            wr.writerows(rows)
+        print(f"\nSaved {args.csv}")
 
 
 if __name__ == "__main__":
