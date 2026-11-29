@@ -7,6 +7,7 @@ from pathlib import Path
 
 def main():
     parser = argparse.ArgumentParser(description="Encode or decode a message in an image.")
+    # Default input and output paths for the images, relative to the script's location if no arugments are provided.
     default_input = Path(__file__).parent / "data" / "output" / "images" / "in1.png"
     default_output = Path(__file__).parent / "data" / "output" / "images" / "out1.png"
     parser.add_argument(
@@ -22,6 +23,7 @@ def main():
     args = parser.parse_args()
 
     select = input("Enter E for Encoding D for Decoding :")
+    # PLS files are still generated in root directory
     if select == 'E':
         if os.path.exists("out.txt"):
             os.remove("out.txt")
@@ -35,6 +37,7 @@ def main():
             passwordText = input("Password :")
             encodedMessage = Cipher.encrypt(secretMessage, passwordText)
             print(encodedMessage)
+            # Passing arguments to the LsbEncoding function to encode the message into the image
             lsb.LsbEncoding(encodedMessage, args.input, args.output)
             if os.path.exists("pls.txt"):
                 os.remove("pls.txt")
