@@ -1,7 +1,7 @@
 import os
 import re
-from original_refactored  import LSB as lsb
-from original_refactored  import AES as Cipher
+from variants.drop_hex_encode import LSB as lsb
+from variants.drop_hex_encode import AES as Cipher
 from pathlib import Path
 from definitions import get_project_root
 

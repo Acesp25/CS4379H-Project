@@ -222,3 +222,4 @@ __marimo__/
 # Other
 *stegexpose/
 .DS_Store
+data/pls.txt.enc
