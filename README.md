@@ -36,6 +36,7 @@ We refactored the original project to be easier to use when building our differe
 The 'compact_pls' variant utilizes bit packing to decrease the size of the generated pls file by 10x.
  - To run our test script, do: `python3 -m tests.compact_pls.compare`
 
+### drop_hex_encode
 We created a `drop_hex_encode` variant that densely packs the message within pixels while also using UTF-8 for encoding the message rather than hex. This allows a longer message to be used on smaller files as well as providing a very small decrease in RAM usage. A test program to compare memory usages between `drop_hex_encode` and `original_refactored` is also included. Results are printed to the console and can also be outputted to a spreadsheet (`.csv` file).
 
 ### no_pls
