@@ -40,8 +40,8 @@ One log per team, kept in the root of your GitHub repository and updated as you 
 | 4 | 2026-11-27 | Reproducibility Checker | Generated code to refactor original project to use password-seeded ordering of message bits instead of a separate PLS file. | OK | yes | Checked the generated code before implementing. After refactoring, ran the project with suggested code changes multiple times to ensure code works as intended. | John Mattes |
 | 5 | 2026-11-27 | Reproducibility Checker | A guide to implement an improved bit-packing method for storing our PLS file. It contained a playbook and methods for me to use to help verifying the output. | OK | yes | Since I didn't have it code for me, I verified the claims by looking into the functions and steps that it was suggesting to ensure what it was telling me is true. | Aaron Espinoza |
 | 6 | 2026-11-29 | Student Researcher | Claimed to find proper foundational and contemporary works from the original paper. | OK | yes | Looked into the papers given and verified that the proper citiations exists. | Aaron Espinoza |
-| 7 | YYYY-MM-DD | | | | | | |
-| 8 | YYYY-MM-DD | | | | | | |
+| 7 | 2026-11-21 | Student Researcher |Claimed that dropping the hex encoding would significantly reduce distortion within the image. |OK  |yes |By removing hex encoding and switching to UTF-8, one byte of the message costs 2.7 pixels rather than 6. | Skylar McCauley| 
+| 8 | 2026-11-29 |Reproducibility Checker |Claimed that removing hex encoding would also reduce the amount of memory required to encode a message within an image. |OK |yes |Using UTF-8 over hex yields a small improvement in memory usage. | Skylar McCauley |
 | 9 | YYYY-MM-DD | | | | | | |
 | 10 | YYYY-MM-DD | | | | | | |
 
@@ -49,8 +49,8 @@ One log per team, kept in the root of your GitHub repository and updated as you 
 
 ## End-of-Semester Summary
 
-* **Total AI outputs logged:** 6
-* **Verified correct:** 6
+* **Total AI outputs logged:** 8
+* **Verified correct:** 8
 * **Failed verification:** 0  
 
 ### The Two Most Consequential AI Failures
@@ -60,4 +60,4 @@ One log per team, kept in the root of your GitHub repository and updated as you 
 * **Failure 2:** [Describe failure, impact, and how it was caught]  
 
 ### Verification Habit
-* **Which verification habit saved your team the most time?** [Describe your team's most effective habit]
+* **Which verification habit saved your team the most time?** Doing our tests and analysis and asking an AI model to verify our findings helped as a quick sanity-check.
