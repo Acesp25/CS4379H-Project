@@ -3,7 +3,7 @@
 **Course:** CS 4379H Cryptography, Fall 2026  
 **Team Name / Number:** Group 5  
 **Paper:** LSB Steganography Using Pixel Locator Sequence with AES  
-**AI Assistant(s) Used:** Claude Sonnet 5, Gemini Nano Banana
+**AI Assistant(s) Used:** Claude Sonnet 5, Gemini Nano Banana, Claude Opus 5
 
 ---
 
