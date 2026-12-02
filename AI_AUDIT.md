@@ -36,28 +36,27 @@ One log per team, kept in the root of your GitHub repository and updated as you 
 |---|------|------|----------------------------------------------------------|----------|----------------------------------|---------------------------------------------|-------------|
 | 1 | 2026-09-27 | Reproducibility Checker | A .md plaintext conversion of the AI_AUDIT.docx file provided for us | OK | yes | Text was copied and pasted into Obsidian to validate the .md format before being added to the repo | Aaron Espinoza |
 | 2 | 2026-10-5 | Quantra Correspondent | A cartoon image demonstrating an application of our paper's steganographic techniques | OK | yes | Upon review, the image's portrayal was accurate and amused us | Aaron Espinoza |
-| 3 | 2026-11-27 | Reproducibility Checker | Generated code to refactor original project to use password-seeded ordering of message bits instead of a separate PLS file. | OK | yes | Checked the generated code before implementing. After refactoring, ran the project with suggested code changes multiple times to ensure code works as intended. | John Mattes |
-| 4 | 2026-11-27 | Reproducibility Checker | A guide to implement an improved bit-packing method for storing our PLS file. It contained a playbook and methods for me to use to help verifying the output. | OK | yes | Since I didn't have it code for me, I verified the claims by looking into the functions and steps that it was suggesting to ensure what it was telling me is true. | Aaron Espinoza |
-| 5 | 2026-11-29 | Student Researcher | Claimed to find proper foundational and contemporary works from the original paper. | OK | yes | Looked into the papers given and verified that the proper citiations exists. | Aaron Espinoza |
-| 6 | YYYY-MM-DD | | | | | | |
+| 3 | 2026-11-4 | Reproducibility Checker | Suggestions for how to reorganize repository directories and code for making the CLI tool.| OK | yes | I checked the AI response before writing code and reorganizing the repo structure to make sure it made sense. The AI output was not just copied and pasted. Ran the program to make sure my changes worked. | John Mattes |
+| 4 | 2026-11-27 | Reproducibility Checker | Generated code to refactor original project to use password-seeded ordering of message bits instead of a separate PLS file. | OK | yes | Checked the generated code before implementing. After refactoring, ran the project with suggested code changes multiple times to ensure code works as intended. | John Mattes |
+| 5 | 2026-11-27 | Reproducibility Checker | A guide to implement an improved bit-packing method for storing our PLS file. It contained a playbook and methods for me to use to help verifying the output. | OK | yes | Since I didn't have it code for me, I verified the claims by looking into the functions and steps that it was suggesting to ensure what it was telling me is true. | Aaron Espinoza |
+| 6 | 2026-11-29 | Student Researcher | Claimed to find proper foundational and contemporary works from the original paper. | OK | yes | Looked into the papers given and verified that the proper citiations exists. | Aaron Espinoza |
 | 7 | YYYY-MM-DD | | | | | | |
 | 8 | YYYY-MM-DD | | | | | | |
 | 9 | YYYY-MM-DD | | | | | | |
-| 10| YYYY-MM-DD | | | | | | |
+| 10 | YYYY-MM-DD | | | | | | |
 
 ---
 
-## End-of-Semester Summary 
-*(Fill in before the final demo)*
+## End-of-Semester Summary
 
-* **Total AI outputs logged:** ______  
-* **Verified correct:** ______  
-* **Failed verification:** ______  
+* **Total AI outputs logged:** 6
+* **Verified correct:** 6
+* **Failed verification:** 0  
 
 ### The Two Most Consequential AI Failures
 *(Present these in Task 6, lessons learned)*
 
-* **Failure 1:** [Describe failure, impact, and how it was caught]  
+* **Failure 1:** [Describe failure, impact, and how it was caught] 
 * **Failure 2:** [Describe failure, impact, and how it was caught]  
 
 ### Verification Habit
