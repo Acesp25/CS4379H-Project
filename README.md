@@ -50,14 +50,14 @@ into the image**
 | in5.png | TODO | TODO |
 
 ### Table 2: compact_pls
-
-| Image | PLS |
-| --- | --- |
-| in1.png | TODO |
-| in2.png | TODO |
-| in3.png | TODO |
-| in4.png | TODO |
-| in5.png | TODO |
+Since the `compact_pls` variant only adjusts the output pls file, the image itself remains untouched. Values displayed in the table were achieved via the `compare.py` script in `tests/compact_pls/`
+| Image | original PLS size | compact_pls size | Shrinkage |
+| --- | --- | --- | --- |
+| in1.png | 7976 Bytes | 664 Bytes | 12.01x smaller|
+| in2.png | 7976 Bytes | 744 Bytes | 10.72x smaller |
+| in3.png | 7976 Bytes | 744 Bytes | 10.72x smaller |
+| in4.png | 7976 Bytes | 744 Bytes | 10.72x smaller |
+| in5.png | 7976 Bytes | 744 Bytes | 10.72x smaller |
 
 ### Table 3: drop_hex_encode
 
