@@ -28,6 +28,57 @@ pip install -r requirements.txt
  - **Example:** `python3 -m variants.compact_pls.main`
  - **Variant Names:** `compact_pls`, `drop_hex_encode`, `no_pls`
 
+## Results
+
+For the following tables, we reproduced the output images with the following secret message and passwords:
+
+* Message: **This secret message has to be embedded
+into the image**
+
+* Message Password: **password**
+
+* PLS Password: **password**
+
+### Table 1: original_refactored
+
+| Image | PSNR | PLS |
+| --- | --- | --- |
+| in1.png | TODO | TODO |
+| in2.png | TODO | TODO |
+| in3.png | TODO | TODO |
+| in4.png | TODO | TODO |
+| in5.png | TODO | TODO |
+
+### Table 2: compact_pls
+
+| Image | PLS |
+| --- | --- |
+| in1.png | TODO |
+| in2.png | TODO |
+| in3.png | TODO |
+| in4.png | TODO |
+| in5.png | TODO |
+
+### Table 3: drop_hex_encode
+
+| Image | PSNR | PLS |
+| --- | --- | --- |
+| in1.png | TODO | TODO |
+| in2.png | TODO | TODO |
+| in3.png | TODO | TODO |
+| in4.png | TODO | TODO |
+| in5.png | TODO | TODO |
+
+### Table 4: no_pls
+
+| Image | PSNR |
+| --- | --- |
+| in1.png | TODO |
+| in2.png | TODO |
+| in3.png | TODO |
+| in4.png | TODO |
+| in5.png | TODO |
+
 ## Our Contributions
 ### General
 We refactored the original project to be easier to use when building our different variant programs.
