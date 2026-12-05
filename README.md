@@ -63,13 +63,13 @@ Since the `compact_pls` variant only adjusts the output pls file, the image itse
 
 ### Table 3: drop_hex_encode
 
-| Image | PSNR | PLS |
-| --- | --- | --- |
-| in1.png | TODO | TODO |
-| in2.png | TODO | TODO |
-| in3.png | TODO | TODO |
-| in4.png | TODO | TODO |
-| in5.png | TODO | TODO |
+| Image | PSNR | Original PLS | PLS without Hex Encoding |
+| --- | --- | --- | --- |
+| in1.png | 85.17 dB | 488 Bytes | 424 Bytes |
+| in2.png | 92.12 dB | 488 Bytes | 424 Bytes |
+| in3.png | 92.93 dB | 488 Bytes | 424 Bytes |
+| in4.png | 91.85 dB | 488 Bytes | 424 Bytes |
+| in5.png | 92.49 dB | 488 Bytes | 424 Bytes |
 
 ### Table 4: no_pls
 
