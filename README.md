@@ -41,6 +41,8 @@ into the image**
 
 ### Table 1: original_refactored
 
+We measured the PSNR value and the `pls.txt.enc` file size produced for each output image by the `original_refactored` program. These reproduced results are used as a baseline to compare with the newer variant programs.
+
 | Image | PSNR | PLS |
 | --- | --- | --- |
 | in1.png | 73.49 dB | 7976 Bytes |
@@ -70,6 +72,8 @@ Since the `compact_pls` variant only adjusts the output pls file, the image itse
 | in5.png | TODO | TODO |
 
 ### Table 4: no_pls
+
+The results in this table show that the images produced from this variant are barely different from those produced by the `original_refactored` program, despite having an additional 4 byte header that results in more LSB's being altered.
 
 | Image | PSNR |
 | --- | --- |
