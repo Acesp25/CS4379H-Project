@@ -43,11 +43,11 @@ into the image**
 
 | Image | PSNR | PLS |
 | --- | --- | --- |
-| in1.png | TODO | TODO |
-| in2.png | TODO | TODO |
-| in3.png | TODO | TODO |
-| in4.png | TODO | TODO |
-| in5.png | TODO | TODO |
+| in1.png | 73.49 dB | 7976 Bytes |
+| in2.png | 78.97 dB | 7976 Bytes |
+| in3.png | 80.81 dB | 7976 Bytes |
+| in4.png | 79.56 dB | 7976 Bytes |
+| in5.png | 80.36 dB | 7976 Bytes |
 
 ### Table 2: compact_pls
 Since the `compact_pls` variant only adjusts the output pls file, the image itself remains untouched. Values displayed in the table were achieved via the `compare.py` script in `tests/compact_pls/`
@@ -73,11 +73,11 @@ Since the `compact_pls` variant only adjusts the output pls file, the image itse
 
 | Image | PSNR |
 | --- | --- |
-| in1.png | TODO |
-| in2.png | TODO |
-| in3.png | TODO |
-| in4.png | TODO |
-| in5.png | TODO |
+| in1.png | 73.44 dB |
+| in2.png | 79.08 dB |
+| in3.png | 80.74 dB |
+| in4.png | 79.38 dB |
+| in5.png | 80.28 dB |
 
 ## Our Contributions
 ### General
