@@ -28,6 +28,61 @@ pip install -r requirements.txt
  - **Example:** `python3 -m variants.compact_pls.main`
  - **Variant Names:** `compact_pls`, `drop_hex_encode`, `no_pls`
 
+## Results
+
+For the following tables, we reproduced the output images with the following secret message and passwords:
+
+* Message: **This secret message has to be embedded
+into the image**
+
+* Message Password: **password**
+
+* PLS Password: **password**
+
+### Table 1: original_refactored
+
+We measured the PSNR value and the `pls.txt.enc` file size produced for each output image by the `original_refactored` program. These reproduced results are used as a baseline to compare with the newer variant programs.
+
+| Image | PSNR | PLS |
+| --- | --- | --- |
+| in1.png | 73.49 dB | 7976 Bytes |
+| in2.png | 78.97 dB | 7976 Bytes |
+| in3.png | 80.81 dB | 7976 Bytes |
+| in4.png | 79.56 dB | 7976 Bytes |
+| in5.png | 80.36 dB | 7976 Bytes |
+
+### Table 2: compact_pls
+Since the `compact_pls` variant only adjusts the output pls file, the image itself remains untouched. Values displayed in the table were achieved via the `compare.py` script in `tests/compact_pls/`
+| Image | original PLS size | compact_pls size | Shrinkage |
+| --- | --- | --- | --- |
+| in1.png | 7976 Bytes | 664 Bytes | 12.01x smaller|
+| in2.png | 7976 Bytes | 744 Bytes | 10.72x smaller |
+| in3.png | 7976 Bytes | 744 Bytes | 10.72x smaller |
+| in4.png | 7976 Bytes | 744 Bytes | 10.72x smaller |
+| in5.png | 7976 Bytes | 744 Bytes | 10.72x smaller |
+
+### Table 3: drop_hex_encode
+
+| Image | PSNR | Original PLS | PLS without Hex Encoding |
+| --- | --- | --- | --- |
+| in1.png | 85.17 dB | 488 Bytes | 424 Bytes |
+| in2.png | 92.12 dB | 488 Bytes | 424 Bytes |
+| in3.png | 92.93 dB | 488 Bytes | 424 Bytes |
+| in4.png | 91.85 dB | 488 Bytes | 424 Bytes |
+| in5.png | 92.49 dB | 488 Bytes | 424 Bytes |
+
+### Table 4: no_pls
+
+The results in this table show that the images produced from this variant are barely different from those produced by the `original_refactored` program, despite having an additional 4 byte header that results in more LSB's being altered.
+
+| Image | PSNR |
+| --- | --- |
+| in1.png | 73.44 dB |
+| in2.png | 79.08 dB |
+| in3.png | 80.74 dB |
+| in4.png | 79.38 dB |
+| in5.png | 80.28 dB |
+
 ## Our Contributions
 ### General
 We refactored the original project to be easier to use when building our different variant programs.
